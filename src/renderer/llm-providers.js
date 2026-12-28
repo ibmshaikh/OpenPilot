@@ -28,6 +28,7 @@ const LOGO = {
   together: `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="8" cy="12" r="4"/><circle cx="16" cy="12" r="4" opacity=".55"/></svg>`,
   mistral: `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 19V5h3.2v5.2L9.8 5H13l-3.8 6L13 19H9.8L6.2 12.8V19H3zm11 0V5h3.2v14H14zm4.8 0V5H22v14h-3.2z"/></svg>`,
   xai: `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.5 4.5 12 12m0 0 7.5 7.5M12 12 19.5 4.5M12 12 4.5 19.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"/></svg>`,
+  greenpt: `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M12 2.5a9.5 9.5 0 1 0 0 19 9.5 9.5 0 1 0 0-19Zm.3 4.3a5.2 5.2 0 1 0 0 10.4 5.2 5.2 0 1 0 0-10.4Z"/></svg>`,
   ollama: `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><ellipse cx="12" cy="14" rx="8" ry="6"/><circle cx="9" cy="13" r="1.2" fill="#111"/><circle cx="15" cy="13" r="1.2" fill="#111"/><path d="M8 8c1.2-2 2.8-3 4-3s2.8 1 4 3" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round"/></svg>`,
   custom: `<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.6"/><path d="M12 8v8M8 12h8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>`,
 };
@@ -107,6 +108,14 @@ export const LLM_PROVIDERS = [
     baseUrl: "https://api.x.ai/v1",
     apiKeyUrl: "https://console.x.ai/",
     logoSvg: LOGO.xai,
+  },
+  {
+    id: "greenpt",
+    name: "GreenPT",
+    description: "OpenAI-compatible EU endpoint",
+    baseUrl: "https://api.greenpt.ai/v1",
+    apiKeyUrl: "https://account.greenpt.ai/api/keys",
+    logoSvg: LOGO.greenpt,
   },
   {
     id: "ollama",
